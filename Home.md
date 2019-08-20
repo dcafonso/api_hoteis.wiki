@@ -1,1 +1,1 @@
-Welcome to the api_hoteis wiki!
+Documento com exemplos dos recursos disponíveis no REST API.
