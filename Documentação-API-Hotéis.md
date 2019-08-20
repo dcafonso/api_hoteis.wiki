@@ -1,12 +1,19 @@
 **Consultar Hotéis**
 
 Possíveis parâmetros de consulta:
+
  cidade ⇒ Filtrar hotéis pela cidade escolhida. Padrão: Vazio
+
  estrelas_min ⇒ Avaliações mínimas de hotéis de 0 a 5. Padrão: 0
+
  estrelas_max ⇒ Avaliações máximas de hotéis de 0 a 5. Padrão: 5
+
  diaria_min ⇒ Valor mínimo da diária do hotel. Padrão: 0
+
  diaria_max ⇒ Valor máximo da diária do hotel. Padrão: 99999
+
  limit ⇒ Quantidade máxima de elementos exibidos por página. Padrão: 50
+
  offset ⇒ Quantidade de elementos pular (geralmente múltiplo de limit). Padrão: 0
 
 **GET - /hoteis**
