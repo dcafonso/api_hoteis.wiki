@@ -16,13 +16,14 @@ Possíveis parâmetros de consulta:
 
  offset ⇒ Quantidade de elementos pular (geralmente múltiplo de limit). Padrão: 0
 
-**GET - /hoteis**
 Ex: /hoteis/?estrelas_min=4.5&diaria_max=600
 
 **GET - /hoteis/{hotel_id} - **  
+
 Ex: /hoteis/bravo
 
 **GET - /hoteis/hotel_id_inexistente**
+
 retorno: {"message": "Hotel not found!"}
 status code 404
 
