@@ -1,4 +1,4 @@
-**# 1. Consultar Hotéis**
+**Consultar Hotéis**
 
 Possíveis parâmetros de consulta:
  cidade ⇒ Filtrar hotéis pela cidade escolhida. Padrão: Vazio
@@ -9,7 +9,7 @@ Possíveis parâmetros de consulta:
  limit ⇒ Quantidade máxima de elementos exibidos por página. Padrão: 50
  offset ⇒ Quantidade de elementos pular (geralmente múltiplo de limit). Padrão: 0
 
-**GET** - **/hoteis**
+**GET - /hoteis**
 Ex: /hoteis/?estrelas_min=4.5&diaria_max=600
 
 **GET - /hoteis/{hotel_id} - **  
