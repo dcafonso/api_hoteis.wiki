@@ -18,7 +18,7 @@ Possíveis parâmetros de consulta:
 
 Ex: /hoteis/?estrelas_min=4.5&diaria_max=600
 
-**GET - /hoteis/{hotel_id} - **  
+**GET - /hoteis/{hotel_id}**  
 
 Ex: /hoteis/bravo
 
@@ -30,7 +30,9 @@ status code 404
 **POST - /hoteis/{hotel_id}**
 
 Header
+
 Content-Type - application/json
+
 Authorization - Bearer {token_acesso}
 
 Request Body
@@ -45,13 +47,17 @@ Request Body
 Status Code - 201 Created; 401 Unauthorized
 
 /hoteis/{id_existente}
+
 retorno: {"message": "Hotel already exists!"}
+
 Status Code - 400 Bad Request
 
 **PUT - /hoteis/{hotel_id}**
 
 Header
+
 Content-Type - application/json
+
 Authorization - Bearer {token_acesso}
 
 Request Body
@@ -68,6 +74,7 @@ Status Code - 200 Ok; 201 Created; 404 Not Found; 401 Unauthorized
 **DELETE - /hoteis/{hotel_id}**
 
 Header
+
 Authorization - Bearer {token_acesso}
 
 Status Code - 200 OK; 404 Not Found; 401 Unauthorized
